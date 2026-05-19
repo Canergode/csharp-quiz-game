@@ -1,0 +1,59 @@
+using System;
+
+namespace QuizGame
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            StartQuiz();
+            Console.ReadLine();
+        }
+
+        private static void StartQuiz()
+        {
+            int correct = 0;
+            int wrong   = 0;
+
+            // Question 1
+            Console.WriteLine("What is the capital of Turkey?");
+            string answer1 = Console.ReadLine();
+            if (answer1 == "Ankara" || answer1 == "ankara")
+            {
+                correct++;
+            }
+            else
+            {
+                wrong++;
+            }
+
+            // Question 2
+            Console.WriteLine("Which continent is Germany in?");
+            string answer2 = Console.ReadLine();
+            if (answer2 == "Europe" || answer2 == "europe")
+            {
+                correct++;
+            }
+            else
+            {
+                wrong++;
+            }
+
+            // Question 3
+            Console.WriteLine("Which team has black and white colors?");
+            string answer3 = Console.ReadLine();
+            if (answer3 == "Besiktas" || answer3 == "besiktas")
+            {
+                correct++;
+            }
+            else
+            {
+                wrong++;
+            }
+
+            // Print results
+            Console.WriteLine("Correct answers: " + correct);
+            Console.WriteLine("Wrong answers:   " + wrong);
+        }
+    }
+}
